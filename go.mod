@@ -1,6 +1,6 @@
 module github.com/opsgenie/opsgenie-go-sdk-v2
 
-go 1.26.1
+go 1.27.5
 
 require (
 	github.com/hashicorp/go-retryablehttp v0.7.8
